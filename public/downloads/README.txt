@@ -1,0 +1,1 @@
+Place Yoseph_Aderaw_Resume.pdf in this directory. The portfolio site links to /downloads/Yoseph_Aderaw_Resume.pdf for CV download.
