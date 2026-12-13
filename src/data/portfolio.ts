@@ -1,9 +1,9 @@
 export const personalInfo = {
   name: "Yoseph Aderaw",
   firstName: "Yoseph",
-  title: "Full-Stack & Mobile Developer",
+  title: "Full-Stack & Mobile Software Engineer",
   tagline:
-    "Full-Stack Developer & Mobile App Engineer passionate about building scalable web platforms, real-time apps, and cross-platform mobile experiences that solve real problems.",
+    "Full-Stack & Mobile Software Engineer at Haye Fintax — building production-grade microservices, React Native apps, AI-powered platforms, and containerized cloud deployments for the Ethiopian market and beyond.",
   location: "Addis Ababa, Ethiopia",
   email: "betrem26@gmail.com",
   phone: "+251910296505",
@@ -15,25 +15,25 @@ export const personalInfo = {
   profileImage: "/images/profile.jpg",
   stats: {
     experience: "3+",
-    projects: "11+",
-    technologies: "20+",
-    platforms: "3",
+    projects: "17+",
+    technologies: "60+",
+    platforms: "4",
     clients: "5+",
   },
   availability: true,
 };
 
 export const aboutInfo = {
-  bio: `Hi, I'm Yoseph Aderaw — a Full-Stack Developer and Mobile App Engineer based in Addis Ababa, Ethiopia. I build end-to-end digital products: from responsive React & Next.js frontends and robust Node.js/Express backends to cross-platform mobile apps with React Native. I'm passionate about clean architecture, great UX, and shipping products that work at scale.`,
+  bio: `Hi, I'm Yoseph Aderaw — a Full-Stack & Mobile Software Engineer at Haye Fintax, based in Addis Ababa, Ethiopia. I build production-grade systems end-to-end: NestJS microservices communicating over Apache Pulsar, React Native apps with Amharic/English localization, AI-powered services (LLM, RAG, vector search, voice coaching, computer vision), and containerized cloud deployments on Kubernetes. I delivered the Besew recruitment ecosystem — a multi-app Ethiopian labor-market platform with event-driven backends, semantic candidate matching with Qdrant, real-time AI voice coaching, and GPU-accelerated proctoring. I'm passionate about clean architecture, security, and shipping systems that work at scale.`,
   details: [
-    { label: "NAME", value: "Yoseph Aderaw" },
-    { label: "ROLE", value: "Full-Stack & Mobile Developer" },
-    { label: "EMAIL", value: "betrem26@gmail.com" },
-    { label: "PHONE", value: "+251910296505" },
+    { label: "NAME",     value: "Yoseph Aderaw" },
+    { label: "ROLE",     value: "Full-Stack & Mobile Software Engineer" },
+    { label: "EMAIL",    value: "betrem26@gmail.com" },
+    { label: "PHONE",    value: "+251910296505" },
     { label: "LOCATION", value: "Addis Ababa, Ethiopia" },
-    { label: "MOBILE", value: "React Native" },
-    { label: "BACKEND", value: "Node.js · NestJS · Express" },
-    { label: "LANGUAGES", value: "Amharic, English" },
+    { label: "COMPANY",  value: "Haye Fintax" },
+    { label: "BACKEND",  value: "NestJS · FastAPI · Express" },
+    { label: "LANGUAGES", value: "Amharic (native) · English (professional)" },
   ],
   education: {
     icon: "🎓",
@@ -44,18 +44,18 @@ export const aboutInfo = {
   },
   currentRole: {
     icon: "💻",
-    title: "Full-Stack & Mobile Developer",
-    company: "Freelance / Open Projects",
-    period: "2022 – Present",
-    type: "Full-Stack · Mobile · Frontend",
+    title: "Full-Stack & Mobile Software Engineer",
+    company: "Haye Fintax",
+    period: "Nov 2026 – Present",
+    type: "Full-Stack · Mobile · AI · DevOps",
   },
   quickFacts: [
-    { icon: "⚛️", text: "React & Next.js web applications" },
-    { icon: "📱", text: "React Native cross-platform mobile apps" },
-    { icon: "🔧", text: "NestJS microservices & REST API backends" },
-    { icon: "🗄️", text: "PostgreSQL, MongoDB database design" },
-    { icon: "🐋", text: "Docker, NGINX & CI/CD deployment" },
-    { icon: "🚀", text: "Full product delivery, end-to-end" },
+    { icon: "⚙️", text: "11 NestJS microservices + 1 Python AI service (production)" },
+    { icon: "📱", text: "React Native 0.73 — 2 mobile apps (iOS & Android)" },
+    { icon: "🤖", text: "AI: OpenAI, Gemini, Ollama, Deepgram, ElevenLabs, PyTorch" },
+    { icon: "🗄️", text: "MongoDB, PostgreSQL, Qdrant (vector DB), Redis, SQLite" },
+    { icon: "🐋", text: "Docker, Kubernetes, GitLab CI, GitHub Actions, Nginx" },
+    { icon: "🔒", text: "JWT, MFA/TOTP, OAuth 2.0, RBAC, Arcjet, rate limiting" },
   ],
 };
 
@@ -70,84 +70,135 @@ export const skillGroups: SkillGroup[] = [
     icon: "🌐",
     category: "Frontend",
     skills: [
-      { name: "React.js", percent: 88 },
-      { name: "Next.js", percent: 80 },
-      { name: "TypeScript", percent: 72 },
-      { name: "Tailwind CSS", percent: 85 },
+      { name: "React.js / React 19",   percent: 90 },
+      { name: "Next.js 14/15/16",      percent: 82 },
+      { name: "TypeScript",            percent: 85 },
+      { name: "Tailwind CSS / MUI",    percent: 88 },
+      { name: "Vite / Storybook",      percent: 78 },
+      { name: "Redux Toolkit / Zustand", percent: 80 },
     ],
   },
   {
     icon: "⚙️",
     category: "Backend & APIs",
     skills: [
-      { name: "Node.js / Express", percent: 85 },
-      { name: "NestJS",            percent: 78 },
-      { name: "REST APIs",         percent: 88 },
-      { name: "JWT / Auth",        percent: 80 },
+      { name: "NestJS 10",             percent: 88 },
+      { name: "FastAPI (Python)",      percent: 72 },
+      { name: "Express.js",            percent: 85 },
+      { name: "REST / Swagger / gRPC", percent: 83 },
+      { name: "WebSockets / Socket.IO", percent: 78 },
+      { name: "Apache Pulsar (event-driven)", percent: 75 },
     ],
   },
   {
     icon: "📱",
     category: "Mobile Development",
     skills: [
-      { name: "React Native", percent: 80 },
-      { name: "React Navigation", percent: 78 },
-      { name: "AsyncStorage / SQLite", percent: 70 },
-      { name: "Android / iOS Build", percent: 65 },
+      { name: "React Native 0.73",     percent: 85 },
+      { name: "React Navigation v6",   percent: 83 },
+      { name: "i18n (Amharic/English)", percent: 80 },
+      { name: "Android / iOS Build",   percent: 72 },
+      { name: "Chapa Payments",        percent: 75 },
+      { name: "SSE / Real-time RN",    percent: 70 },
     ],
   },
   {
     icon: "🗄️",
-    category: "Database & Tools",
+    category: "Databases",
     skills: [
-      { name: "MySQL / PostgreSQL", percent: 80 },
-      { name: "MongoDB",            percent: 72 },
-      { name: "Prisma ORM",         percent: 68 },
-      { name: "Git & GitHub",       percent: 88 },
+      { name: "MongoDB + Mongoose",    percent: 88 },
+      { name: "PostgreSQL + Prisma",   percent: 82 },
+      { name: "Qdrant (Vector DB)",    percent: 70 },
+      { name: "Redis (caching)",       percent: 72 },
+      { name: "SQLite / libSQL (Turso)", percent: 75 },
+      { name: "MySQL",                 percent: 78 },
+    ],
+  },
+  {
+    icon: "🤖",
+    category: "AI / ML",
+    skills: [
+      { name: "OpenAI GPT / Gemini",   percent: 78 },
+      { name: "RAG + Qdrant pipelines", percent: 72 },
+      { name: "Deepgram / ElevenLabs", percent: 70 },
+      { name: "PyTorch / CUDA (GPU)",  percent: 60 },
+      { name: "OpenCV / InsightFace",  percent: 62 },
+      { name: "Faster Whisper (Amharic)", percent: 65 },
     ],
   },
   {
     icon: "🐋",
-    category: "DevOps & Infrastructure",
+    category: "DevOps & Cloud",
     skills: [
-      { name: "Docker",         percent: 72 },
-      { name: "NGINX",          percent: 70 },
-      { name: "Apache Pulsar",  percent: 65 },
-      { name: "CI/CD Pipelines", percent: 68 },
+      { name: "Docker / Docker Compose", percent: 82 },
+      { name: "Kubernetes (K8s)",       percent: 70 },
+      { name: "GitLab CI / GitHub Actions", percent: 80 },
+      { name: "Nginx",                  percent: 75 },
+      { name: "AWS S3 / MinIO",         percent: 70 },
+      { name: "Render / Vercel / Koyeb", percent: 82 },
+    ],
+  },
+  {
+    icon: "🔒",
+    category: "Security & Auth",
+    skills: [
+      { name: "JWT + Passport.js",     percent: 88 },
+      { name: "MFA / TOTP (Speakeasy)", percent: 75 },
+      { name: "Google OAuth 2.0",      percent: 78 },
+      { name: "Clerk Auth",            percent: 80 },
+      { name: "Arcjet (bot protection)", percent: 68 },
+      { name: "Rate limiting / RBAC",  percent: 85 },
+    ],
+  },
+  {
+    icon: "🧪",
+    category: "Testing",
+    skills: [
+      { name: "Jest + Supertest",      percent: 82 },
+      { name: "Vitest + Playwright",   percent: 75 },
+      { name: "fast-check (property)", percent: 65 },
+      { name: "mongodb-memory-server", percent: 72 },
+      { name: "Storybook / Chromatic", percent: 70 },
+      { name: "@testing-library/react", percent: 78 },
     ],
   },
 ];
 
 export const allTechnologies = [
-  "React.js",
-  "Next.js",
-  "TypeScript",
-  "JavaScript",
-  "React Native",
-  "Node.js",
-  "NestJS",
-  "Express.js",
-  "REST API",
-  "JWT Auth",
-  "MySQL",
-  "MongoDB",
-  "PostgreSQL",
-  "Prisma",
-  "Tailwind CSS",
-  "Bootstrap",
-  "SASS / SCSS",
-  "Vite",
-  "Clerk Auth",
-  "Cloudinary",
-  "Recharts",
-  "Framer Motion",
-  "Redux / Zustand",
+  // Languages
+  "TypeScript", "JavaScript", "Python 3",
+  // Frontend
+  "React.js", "Next.js", "Vite", "Tailwind CSS", "MUI", "Chakra UI",
+  "Radix UI", "Framer Motion", "Styled Components", "SCSS / Sass",
+  "Redux Toolkit", "Redux Saga", "Zustand", "Storybook", "Recharts",
+  // Mobile
+  "React Native", "React Navigation", "Expo toolchain",
+  "React Native Paper", "UI Kitten (EVA)", "Chapa Payments",
+  // Backend
+  "NestJS", "FastAPI", "Express.js", "REST API", "Swagger / OpenAPI",
+  "gRPC", "WebSockets", "Socket.IO", "SSE",
+  // Databases & ORM
+  "MongoDB", "PostgreSQL", "MySQL", "Redis", "Qdrant (Vector DB)",
+  "SQLite", "Turso / libSQL", "Prisma", "Mongoose",
+  // AI / ML
+  "OpenAI GPT", "Google Gemini", "Ollama", "RAG Pipelines",
+  "Deepgram (ASR)", "ElevenLabs (TTS)", "Faster Whisper",
+  "InsightFace", "MediaPipe", "OpenCV",
+  "PyTorch", "Stable Diffusion", "HuggingFace Transformers",
+  // Messaging
   "Apache Pulsar",
-  "Docker",
-  "NGINX",
-  "Git",
-  "Swagger",
-  "Figma",
+  // Auth & Security
+  "JWT", "Passport.js", "Clerk", "Google OAuth 2.0",
+  "MFA / TOTP", "Arcjet", "bcrypt", "RBAC",
+  // DevOps & Cloud
+  "Docker", "Docker Compose", "Kubernetes", "GitLab CI", "GitHub Actions",
+  "Nginx", "PM2", "Render", "Vercel", "Koyeb",
+  "AWS S3", "MinIO", "Cloudinary", "Neon (Postgres)",
+  // Testing
+  "Jest", "Vitest", "Playwright", "Supertest", "fast-check",
+  "mongodb-memory-server", "Chromatic",
+  // Tools
+  "Git", "Figma", "Postman", "Prisma Studio",
 ];
 
 export type Project = {
@@ -162,75 +213,125 @@ export type Project = {
 
 // TODO: Replace github links with actual repo URLs when repos are made public
 export const projects: Project[] = [
-  {
-    title: "Besew Online — Job & Agency Platform",
-    description:
-      "A full-scale job-seeker and service-provider agency platform. Public React/Vite/TypeScript frontend with advanced filtering, employer dashboards, 3D magnetic hover cards, Framer Motion animations, and a complete microservices backend.",
-    category: "Full-Stack",
-    tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Microservices", "Framer Motion"],
-    github: "https://github.com/Betrem26",
-    icon: "🏢",
-  },
-  {
-    title: "Besew Agency — Worker Marketplace Mobile App",
-    description:
-      "A 3-role React Native marketplace connecting householders, brokers, and agents for domestic worker placement. Features broker dashboard with candidate management, commission/escrow tracking, contract builder, trust score system, household requests, worker verification (ID/health), matching engine, salary tracker, QR codes, maps, Ethiopian calendar, multi-language support (Amharic, English, Oromifa, Somali, Tigrinya, Arabic), and Chapa payment integration.",
-    category: "Mobile",
-    tags: ["React Native", "React Navigation", "Maps", "QR Code", "i18n", "Escrow", "JWT", "Chapa", "Android", "iOS"],
-    github: "https://github.com/Betrem26",
-    icon: "🤝",
-  },
+  // ── PRODUCTION: BESEW PLATFORM ──────────────────────────────────────────
   {
     title: "Besew Online — Job Seeker Mobile App",
     description:
-      "Cross-platform React Native mobile app for the Besew job platform. Features OTP authentication, employee onboarding, job browsing, AI-powered career coaching, psychometric assessments, casting marketplace, bottom-tab navigation, and full Android/iOS build with Chapa payment integration.",
+      "Cross-platform React Native 0.73 app for the Ethiopian job market. Features OTP authentication, Amharic/English i18n, Ethiopian calendar, Chapa payment integration, SSE-based AI response streaming, psychometric assessments, casting marketplace, and full Android/iOS build automation.",
     category: "Mobile",
-    tags: ["React Native", "TypeScript", "React Navigation", "Chapa", "JWT Auth", "AsyncStorage", "Android", "iOS"],
+    tags: ["React Native", "TypeScript", "React Navigation", "Chapa", "i18n", "AsyncStorage", "SSE", "Android", "iOS"],
     github: "https://github.com/Betrem26",
     icon: "📱",
   },
   {
-    title: "Besew — Microservices Backend",
+    title: "Besew Agency — Broker Mobile App",
     description:
-      "Production-grade NestJS microservices backend powering the Besew platform. Services include: account, job, matching, casting, commission/escrow, notification (SMS/email/push via Pulsar), employer-dashboard, career-intelligence (AI/RAG/LLM), psychometric-engine, and party-profile. Deployed with Docker, NGINX, and CI/CD pipelines.",
-    category: "Full-Stack",
-    tags: ["NestJS", "Node.js", "PostgreSQL", "MongoDB", "Docker", "Apache Pulsar", "JWT", "Swagger", "NGINX"],
+      "React Native marketplace for employment agency brokers. Features broker dashboard, candidate management, commission/escrow tracking, trust score, QR codes, Google Maps, Ethiopian calendar, multi-language support (Amharic, English, Oromifa), and APK build scripts.",
+    category: "Mobile",
+    tags: ["React Native", "UI Kitten (EVA)", "React Navigation", "Maps", "QR Code", "i18n", "Escrow", "GitLab CI"],
     github: "https://github.com/Betrem26",
-    icon: "⚙️",
+    icon: "🤝",
   },
   {
     title: "Besew Admin Dashboard",
     description:
-      "Enterprise admin panel for the Besew platform. Built with React, TypeScript, Redux Saga, Chakra UI, and Recharts. Includes role management, analytics dashboards, user/job/subscription management, and full REST API integration.",
+      "Enterprise React + Vite admin panel for employers and platform admins. Redux Toolkit, Redux Saga, MUI v5, Chakra UI, Recharts analytics, role-based views, multi-environment Docker/Nginx deployment, and SSH-based CI/CD.",
     category: "Web",
-    tags: ["React", "TypeScript", "Redux Saga", "Chakra UI", "Recharts", "Framer Motion"],
+    tags: ["React", "TypeScript", "Redux Toolkit", "Redux Saga", "MUI", "Chakra UI", "Docker", "Nginx", "GitLab CI"],
     github: "https://github.com/Betrem26",
     icon: "🖥️",
   },
   {
-    title: "School Management Dashboard",
+    title: "Besew Public Website",
     description:
-      "Full-stack Next.js school management system with attendance tracking, finance charts, student/teacher/class management, role-based access via Clerk Auth, Prisma ORM, real-time calendar, and Cloudinary image uploads.",
-    category: "Full-Stack",
-    tags: ["Next.js", "TypeScript", "Prisma", "Clerk Auth", "Recharts", "PostgreSQL", "Cloudinary"],
+      "Public-facing job platform (React 18 + Vite 7). Real-time AI voice coach via Socket.IO + Deepgram + ElevenLabs, Amharic/English i18n, Storybook component library, Playwright E2E tests, Vitest unit tests, fast-check property-based tests, and Nginx/Docker deployment.",
+    category: "Web",
+    tags: ["React", "TypeScript", "Vite", "Socket.IO", "Storybook", "Playwright", "Vitest", "Tailwind CSS", "Docker"],
     github: "https://github.com/Betrem26",
-    icon: "🏫",
+    icon: "🌐",
   },
   {
-    title: "Chatify — Full-Stack Chat App",
+    title: "Besew Microservices Backend (11 services)",
     description:
-      "Real-time full-stack chat application with authentication, image uploads via Cloudinary, API rate-limiting with Arcjet, MongoDB persistence, Zustand state management, and DaisyUI components.",
+      "Production NestJS 10 microservices: account (MFA/TOTP, Google OAuth), job (OpenAI/Gemini AI), matching (Qdrant RAG vector search), notification (hexagonal architecture, AfroMessage SMS), casting (FFmpeg, MinIO), commission (escrow, event-driven), party (AWS S3, Telegram bot), career-intelligence (Deepgram STT, ElevenLabs TTS, gRPC, Prometheus), employer-dashboard, psychometric-engine (RIASEC/Big Five, LLM questions), all over Apache Pulsar.",
     category: "Full-Stack",
-    tags: ["React", "Node.js", "MongoDB", "Express", "Cloudinary", "Zustand", "Tailwind CSS"],
+    tags: ["NestJS", "TypeScript", "MongoDB", "Apache Pulsar", "Docker", "Kubernetes", "GitLab CI", "Swagger", "Redis", "Qdrant"],
+    github: "https://github.com/Betrem26",
+    icon: "⚙️",
+  },
+  {
+    title: "AI Proctor — Computer Vision Proctoring",
+    description:
+      "Python FastAPI service with GPU inference on Tesla T4 (CUDA 12.1). Real-time face detection (InsightFace + ONNX), head pose and gaze tracking (MediaPipe), Amharic speech recognition (Faster Whisper), audio emotion analysis (Librosa), Stable Diffusion visual generation, Gemini/Ollama LLM screenplay generation — streamed over SSE.",
+    category: "Full-Stack",
+    tags: ["Python", "FastAPI", "PyTorch", "CUDA", "OpenCV", "InsightFace", "MediaPipe", "Faster Whisper", "Stable Diffusion", "Gemini", "Ollama"],
+    github: "https://github.com/Betrem26",
+    icon: "🤖",
+  },
+  // ── PRODUCTION: GIBI GUBAIE ─────────────────────────────────────────────
+  {
+    title: "Gibi Gubaie — Student Association System",
+    description:
+      "Full-stack monorepo for Ethiopian Orthodox university student organization management. NestJS + Prisma + PostgreSQL (Neon) backend with Clerk auth, Twilio SMS reminders, and cron scheduling. React 18 + Vite frontend with Socket.IO real-time updates and Vitest tests. Deployed on Render and Vercel.",
+    category: "Full-Stack",
+    tags: ["NestJS", "Prisma", "PostgreSQL", "Clerk", "Twilio", "React", "Vite", "Socket.IO", "Vitest", "Docker"],
+    github: "https://github.com/Betrem26/gibi-gubaie-backend",
+    icon: "🏛️",
+  },
+  // ── TELEGRAM BOTS ───────────────────────────────────────────────────────
+  {
+    title: "DMU Gibi Gubaie Bot — Telegram Academic Bot",
+    description:
+      "Telegram bot (Telegraf v4 + SQLite) for DMU student association. Handler-based command routing, reply rules engine, department/representative management, stateful onboarding flows, and GitHub Actions CI.",
+    category: "Full-Stack",
+    tags: ["Node.js", "Telegraf", "SQLite", "better-sqlite3", "GitHub Actions"],
+    github: "https://github.com/Betrem26/DMU-Gibi-Gubaie-Bot",
+    icon: "🤖",
+  },
+  {
+    title: "Tewahdo Betekabo Bot — Church Community Bot",
+    description:
+      "Telegram bot for Tewahedo Orthodox church community. Telegraf v4 + Turso/libSQL (cloud-synced distributed SQLite). Multi-platform deployment: Koyeb, Render, and PM2 self-hosted, with automated backup scripts.",
+    category: "Full-Stack",
+    tags: ["Node.js", "Telegraf", "Turso", "libSQL", "Koyeb", "Render", "PM2"],
+    github: "https://github.com/Betrem26/Tewahdo-Betekabo-Bot",
+    icon: "⛪",
+  },
+  // ── PERSONAL PROJECTS ───────────────────────────────────────────────────
+  {
+    title: "Portfolio Site",
+    description:
+      "Personal developer portfolio — Next.js 16 (App Router, SSR/SSG), React 19, Tailwind CSS v4, Nodemailer contact form, deployed on Vercel.",
+    category: "Web",
+    tags: ["Next.js", "React 19", "Tailwind CSS v4", "Nodemailer", "TypeScript", "Vercel"],
+    github: "https://github.com/Betrem26/portfolio-site",
+    live: "https://portfolio-site-betrem26.vercel.app",
+    icon: "🗂️",
+  },
+  {
+    title: "Chatify — Real-Time Chat App",
+    description:
+      "Full-stack chat application. React 19 + Zustand + Socket.IO frontend; Express + MongoDB + Socket.IO backend with JWT cookie auth, Cloudinary media uploads, Resend email verification, and Arcjet bot protection and rate limiting.",
+    category: "Full-Stack",
+    tags: ["React 19", "Zustand", "Socket.IO", "Express", "MongoDB", "Cloudinary", "Arcjet", "Resend", "DaisyUI"],
     github: "https://github.com/Betrem26",
     icon: "💬",
   },
   {
+    title: "School Management Dashboard",
+    description:
+      "Full-stack Next.js 14 school management system. Prisma v5/v6 + PostgreSQL, Clerk v5 role-based access, React Hook Form + Zod validation, Recharts analytics, React Big Calendar scheduling, and Cloudinary image management.",
+    category: "Full-Stack",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Clerk", "Zod", "Recharts", "Cloudinary", "Docker"],
+    github: "https://github.com/Betrem26",
+    icon: "🏫",
+  },
+  {
     title: "Bonik E-Commerce Website",
     description:
-      "Feature-rich React e-commerce store with product listings, shopping cart, category browsing, MUI components, and React Router navigation.",
+      "React 17 SPA e-commerce store with product listings, shopping cart, MUI v5 components, Styled Components theming, and React Slick product carousels.",
     category: "Web",
-    tags: ["React", "MUI", "React Router", "Styled Components"],
+    tags: ["React", "MUI", "Styled Components", "React Slick", "React Router"],
     github: "https://github.com/Betrem26",
     live: "https://648e99873722947deac636f5--sage-dusk-64ff08.netlify.app/",
     icon: "🛒",
@@ -238,9 +339,9 @@ export const projects: Project[] = [
   {
     title: "Education Academy Website",
     description:
-      "Full-featured education platform landing page with course listings, instructor profiles, MUI components, Google Maps integration, and responsive multi-section layout.",
+      "React 18 education platform with course listings, instructor profiles, MUI v5 components, Google Maps integration, and responsive multi-section layout.",
     category: "Web",
-    tags: ["React", "MUI", "Google Maps", "React Router"],
+    tags: ["React", "MUI", "Google Maps", "Styled Components", "React Router"],
     github: "https://github.com/Betrem26",
     live: "https://scintillating-smakager-860376.netlify.app/",
     icon: "🎓",
@@ -248,18 +349,18 @@ export const projects: Project[] = [
   {
     title: "Login & Registration System",
     description:
-      "Secure full-stack authentication system with React frontend and Express/Node.js backend. Features JWT-based login, registration, protected routes, and Axios API integration.",
+      "Full-stack authentication flow — React 19 + rolldown-vite (Rust bundler) frontend with SCSS, Axios, and React Router; Express + MySQL backend with JWT and Nodemon.",
     category: "Full-Stack",
-    tags: ["React", "Vite", "Node.js", "Express", "JWT", "Axios", "SASS"],
+    tags: ["React", "Vite", "SCSS", "Axios", "Express", "MySQL", "JWT"],
     github: "https://github.com/Betrem26",
     icon: "🔐",
   },
   {
     title: "Plants Admin Dashboard",
     description:
-      "Responsive admin dashboard for plant management built with React and SASS. Features data tables, icon-based metrics, and a clean modular UI system.",
+      "Responsive React 19 admin dashboard with a pure SCSS custom design system — no UI library. Data tables, icon-based metrics, and a clean modular component structure.",
     category: "Web",
-    tags: ["React", "SASS", "React Icons", "CSS Modules"],
+    tags: ["React", "SCSS", "React Icons", "CRA"],
     github: "https://github.com/Betrem26",
     icon: "🌿",
   },
