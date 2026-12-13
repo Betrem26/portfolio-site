@@ -2,25 +2,29 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Yoseph Aderaw | Full-Stack & Mobile Developer",
+  title: "Yoseph Aderaw | Full-Stack & Mobile Software Engineer",
   description:
-    "Full-Stack Developer & Mobile App Engineer based in Addis Ababa, Ethiopia. Specializing in React, Next.js, React Native, Node.js, and Express.",
+    "Full-Stack & Mobile Software Engineer at Haye Fintax. NestJS microservices, React Native, AI/ML, Kubernetes, Apache Pulsar — Addis Ababa, Ethiopia.",
   keywords: [
     "Yoseph Aderaw",
-    "Full-Stack Developer",
-    "Mobile App Developer",
+    "Full-Stack Software Engineer",
+    "Mobile Software Engineer",
     "React Native",
+    "NestJS",
     "React",
     "Next.js",
     "Node.js",
-    "Express",
+    "Haye Fintax",
+    "Besew",
     "Ethiopia",
+    "AI",
+    "Microservices",
   ],
   authors: [{ name: "Yoseph Aderaw" }],
   openGraph: {
-    title: "Yoseph Aderaw | Full-Stack & Mobile Developer",
+    title: "Yoseph Aderaw | Full-Stack & Mobile Software Engineer",
     description:
-      "Building scalable web platforms, real-time apps, and cross-platform mobile experiences.",
+      "Building production-grade microservices, AI-powered platforms, and cross-platform mobile apps.",
     type: "website",
   },
 };
